@@ -10,7 +10,13 @@
 # Overview of the gameplay
 
 # Game screens and flow
+[[pic/start.png]]
+[[pic/stage.png]]
+[[pic/strategy panel.png]]
+[[pic/board.png]]
 [[pic/board1.png]]
+[[pic/move output.png]]
+[[pic/credits.png]]
 
 # User Interface
 
