@@ -27,10 +27,11 @@ Once clicked on it the Stage selection appears which ask the player to select th
 
 [[pic/help.png]]
 
-Once the player selects the difficult level he is shown a strategy panel where he can arrange the position of his 
-
+Once the player selects the difficult level he is shown a strategy panel where he can arrange the position of his warships or use the random option on the right panel or delete the positions he have chosen and once he has arranged it the play Icon appears to prompt the user to start the game.
+*Strategy Panel* 
 
 [[pic/strategy panel.png]]
+
 [[pic/board.png]]
 [[pic/board1.png]]
 [[pic/move output.png]]
