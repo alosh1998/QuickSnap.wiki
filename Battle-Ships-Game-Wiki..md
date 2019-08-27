@@ -13,22 +13,23 @@
 ## _Overview of Game screens:_
 The game starts with a splash sound and shows the start screen which has a few options outlined such as the extend screen icon, the audio on/off icon and in the middle is the big Play/Start icon as shown below.
 
-*Start/Main Screen*
+*_Start/Main Screen_*
 
 [[pic/start.png]]
 
 Once clicked on it the Stage selection appears which ask the player to select the difficulty level of the game while also showing the different icon such as "?" which refers to the help section (image displayed below), "X" to go back to the main screen/ start screen and the audio on/off.
 
-*Stage Selection* 
+*_Stage Selection_* 
 
 [[pic/stage.png]] 
 
-*Help* 
+*_Help_* 
 
 [[pic/help.png]]
 
 Once the player selects the difficult level he is shown a strategy panel where he can arrange the position of his warships or use the random option on the right panel or delete the positions he have chosen and once he has arranged it the play Icon appears to prompt the user to start the game.
-*Strategy Panel* 
+
+*_Strategy Panel_* 
 
 [[pic/strategy panel.png]]
 
