@@ -17,6 +17,12 @@ The game starts with a splash sound and shows the start screen which has a few o
 
 [[pic/start.png]]
 
+Notice that the start screen also has the icon of "i" there, it holds the credit information of the game contributors. when clicked a popup appears like the one shown below.
+
+*_Credits_*
+
+[[pic/credits.png]]
+
 Once clicked on it the Stage selection appears which ask the player to select the difficulty level of the game while also showing the different icon such as "?" which refers to the help section (image displayed below), "X" to go back to the main screen/ start screen and the audio on/off.
 
 *_Stage Selection_* 
@@ -43,10 +49,11 @@ Now, this is the main board screen that the player is presented with once the ga
 
 [[pic/board1.png]]
 
+Based on the coordinate selection the missile is launched from the battleship aiming at the enemy fleet where the screen changes to an more graphical output of the launch and attack sequence, as shown below.
+
+*_Attack/missile launch_* 
 
 [[pic/move output.png]]
-[[pic/credits.png]]
-
 
 # User Interface
 
