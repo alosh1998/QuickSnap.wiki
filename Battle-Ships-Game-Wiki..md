@@ -55,6 +55,12 @@ Based on the coordinate selection the missile is launched from the battleship ai
 
 [[pic/move output.png]]
 
+A summarisation of the entire Game Flow can be seen in the below flow chart.
+
+*_Game Flow_* 
+
+[[pic/flow.png]]
+
 # User Interface
 
 # Gameplay
