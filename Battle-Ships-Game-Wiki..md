@@ -10,7 +10,7 @@
 # Overview of the gameplay
 
 # Game screens and flow
-
+[[images/start.png]]
 # User Interface
 
 # Gameplay
