@@ -11,6 +11,7 @@
 
 # Game screens and flow
 [[images/start.png]]
+
 [[images/board.png]]
 
 # User Interface
