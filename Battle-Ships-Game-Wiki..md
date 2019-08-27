@@ -10,7 +10,7 @@
 # Overview of the gameplay
 
 # Game screens and flow
-## _Overview of Game screens:_
+### _Overview of Game screens:_
 The game starts with a splash sound and shows the start screen which has a few options outlined such as the extend screen icon, the audio on/off icon and in the middle is the big Play/Start icon as shown below.
 
 *_Start/Main Screen_*
@@ -32,9 +32,18 @@ Once the player selects the difficult level he is shown a strategy panel where h
 *_Strategy Panel_* 
 
 [[pic/strategy panel.png]]
- 
+
+Now, this is the main board screen that the player is presented with once the game starts. Here the Player hover's the mouse over each box where each box represents a coordinate and those coordinate are used to hit the enemy fleet as shown in the image below. 
+
+*_Game Board_* 
+
 [[pic/board.png]]
+
+*_Logical game board_* 
+
 [[pic/board1.png]]
+
+
 [[pic/move output.png]]
 [[pic/credits.png]]
 
