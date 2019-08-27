@@ -32,7 +32,7 @@ Once the player selects the difficult level he is shown a strategy panel where h
 *_Strategy Panel_* 
 
 [[pic/strategy panel.png]]
-
+ 
 [[pic/board.png]]
 [[pic/board1.png]]
 [[pic/move output.png]]
