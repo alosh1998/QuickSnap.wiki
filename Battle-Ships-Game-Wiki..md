@@ -10,7 +10,11 @@
 # Overview of the gameplay
 
 # Game screens and flow
+## _Overview of Game screens:_
+The game starts with a splash sound and shows the start screen which has a few options outlined such as the extend screen icon, the audio on/off icon and in the middle is the big Play/Start icon as shown below.
 [[pic/start.png]]
+
+Once clicked on it the Stage selection appears which ask the player to select the difficulty level of the game while also showing the different icon such as
 [[pic/stage.png]]
 [[pic/strategy panel.png]]
 [[pic/board.png]]
