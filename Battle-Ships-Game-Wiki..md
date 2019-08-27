@@ -21,7 +21,7 @@ Once clicked on it the Stage selection appears which ask the player to select th
 [[pic/board1.png]]
 [[pic/move output.png]]
 [[pic/credits.png]]
-
+[[pic/help.png]]
 
 # User Interface
 
