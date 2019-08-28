@@ -62,22 +62,22 @@ A summarisation of the entire Game Flow can be seen in the below flow chart.
 [[pic/flow.png]]
 
 # User Interface
-Ships
+****__**Ships**__****
 Both the players are given 10 ships in total :
-	4 X Size1 
-	3 X Size 2
-	2 X Size 3 
-	1 X Size 4
-Process
-	Strategize and arrange your ships in the grids provided 
-	Start the game
-	 Opponents grid will appear on screen
-	Try to find the hidden enemy ships on the grid 
-	If you pick wrong box [.] will appear and another player’s turn will come otherwise [ X ] will appear on opponent’s grid and their ship will be destroyed.
-	When all the ships of opponent are destroyed game is finished and you win the game.
-Moving ships
+* 	4 X Size1 
+*	3 X Size 2
+*	2 X Size 3 
+*	1 X Size 4
+**Process**
+*	Strategize and arrange your ships in the grids provided 
+*	Start the game
+*	 Opponents grid will appear on screen
+*	Try to find the hidden enemy ships on the grid 
+*	If you pick wrong box [.] will appear and another player’s turn will come otherwise [ X ] will appear on opponent’s grid and their ship will be destroyed.
+*	When all the ships of opponent are destroyed game is finished and you win the game.
+**Moving ships**
 When you start the game ships will appear in random order. You can leave it as is or you can Left click on ship and drag it to the position where you want to put it. Otherwise you can also use the random button provided below to put ships on random position.
-Game Screens
+**Game Screens**
 The game stays on only one page and does not have any visual graphics. First player takes the turn then part of left screen blurs out for other players turn.
 
 # Gameplay
