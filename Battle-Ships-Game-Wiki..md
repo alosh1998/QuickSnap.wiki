@@ -113,3 +113,20 @@ Game Mode
 Board
 
 [[pic/board.png]]
+
+
+Sounds
+
+Background Music https://www.freesoundeffects.com/free-track/basic-rock-fillintocra-1-a6-426750/
+
+Gameplay background music https://www.freesoundeffects.com/track/surf-gulls-shiphorn-623/
+
+Hit soundtrack https://www.freesoundeffects.com/free-track/explosion-3-466448/
+
+Win soundtrack https://www.freesoundeffects.com/free-track/applause3-426808/
+
+Lose Soundtrack https://www.freesoundeffects.com/track/video-game--game-over-3--85499/
+
+Miss the target soundtrack https://www.freesoundeffects.com/track/missile-fly-by-69863/miss/
+
+Error Soundtrack https://www.freesoundeffects.com/track/menu-sfx--wrong---invalid-selection---5-56053/
