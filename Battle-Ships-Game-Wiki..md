@@ -100,3 +100,16 @@ The players sit down facing each other and secretly placing their ships in the b
 
 
 ## Assets
+Pictures and Screenshots
+
+Main menu
+
+[[pic/start.png]]
+
+Game Mode
+
+[[pic/stage.png]] 
+
+Board
+
+[[pic/board.png]]
