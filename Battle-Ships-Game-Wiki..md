@@ -62,23 +62,20 @@ A summarisation of the entire Game Flow can be seen in the below flow chart.
 [[pic/flow.png]]
 
 # User Interface
-## ****__**Ships**__****
-Both the players are given 10 ships in total :
-* 	4 X Size1 
-*	3 X Size 2
-*	2 X Size 3 
-*	1 X Size 4
-## **Process**
-*	Strategize and arrange your ships in the grids provided 
-*	Start the game
-*	 Opponents grid will appear on screen
-*	Try to find the hidden enemy ships on the grid 
-*	If you pick wrong box [.] will appear and another player’s turn will come otherwise [ X ] will appear on opponent’s grid and their ship will be destroyed.
-*	When all the ships of opponent are destroyed game is finished and you win the game.
-## **Moving ships**
-When you start the game ships will appear in random order. You can leave it as is or you can Left click on ship and drag it to the position where you want to put it. Otherwise you can also use the random button provided below to put ships on random position.
-## **Game Screens**
-The game stays on only one page and does not have any visual graphics. First player takes the turn then part of left screen blurs out for other players turn.
+## Ship size (6 ships in total)
+* 	1 Ship worth 3 squares
+*	2 Ships worth 4 squares
+*	1 Ship worth 5 squares
+*	1 Ship worth 6 squares
+*	1 Ship worth 10 squares
+## 1st screen- 
+Game opens with a play button in the centre and options like full screen and sound are on top corners.
+## 2nd screen 
+This is strategy screen a grid will appear on screen and player is asked to Strategize and arrange the ships in the grids provided. Reset button is available on side 
+## 3rd screen 
+In this screen grid will appear and player is asked to choose one box. This triggers the 4th screen which includes visual graphics and shows a rocket coming out of one of ships and attacking enemy’s base. If enemy has put ship in the chosen box a blast will appear otherwise water splash will appear.
+## Last screen 
+After game end results appear on the screen and play again button comes up.
 
 # Gameplay
 Battleship is a board game where two players try to guess where the opponent’s ships are located in order to sink them before losing his/her fleet first. During world war 1 the game was mostly played using paper and pencil, later in 1967 it changed to be a plastic board game. The main purpose of the game is to guess where the opponent fleet are located in the board that is made up of vertical and horizontal grid. One player at a time calls out the location coordinates in the other’s player board in attempt to discover the exact location of the ship and sink them.
@@ -100,33 +97,3 @@ The players sit down facing each other and secretly placing their ships in the b
 
 
 ## Assets
-Pictures and Screenshots
-
-Main menu
-
-[[pic/start.png]]
-
-Game Mode
-
-[[pic/stage.png]] 
-
-Board
-
-[[pic/board.png]]
-
-
-Sounds
-
-Background Music https://www.freesoundeffects.com/free-track/basic-rock-fillintocra-1-a6-426750/
-
-Gameplay background music https://www.freesoundeffects.com/track/surf-gulls-shiphorn-623/
-
-Hit soundtrack https://www.freesoundeffects.com/free-track/explosion-3-466448/
-
-Win soundtrack https://www.freesoundeffects.com/free-track/applause3-426808/
-
-Lose Soundtrack https://www.freesoundeffects.com/track/video-game--game-over-3--85499/
-
-Miss the target soundtrack https://www.freesoundeffects.com/track/missile-fly-by-69863/miss/
-
-Error Soundtrack https://www.freesoundeffects.com/track/menu-sfx--wrong---invalid-selection---5-56053/
