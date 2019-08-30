@@ -123,7 +123,7 @@ https://github.com/alosh1998/QuickSnap/wiki/pic/stage.png
 Ships 
 
 
-[[pic/ship1.png]]
+[[pic/ship1.png]] [[pic/ship2.png]]  [[pic/ship3.png]]  [[pic/ship4.png]]  [[pic/ship5.png]]  [[pic/ship6.png]]
 
 
 Board
