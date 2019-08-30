@@ -130,7 +130,9 @@ Board
 https://github.com/alosh1998/QuickSnap/wiki/pic/board.png
 
 End Screen 
- 
+
+[[pic/win.png]] 
+
 Sounds  
 Background Music
 https://www.freesoundeffects.com/free-track/basic-rock-fillintocra-1-a6-426750/
