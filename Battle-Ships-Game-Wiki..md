@@ -6,6 +6,12 @@
 6. [Assets](#Assets)
 
 # Team and Title Details
+****Battleship Game
+Team member Jahanzaib Madhwani (101974245)
+Team member Ali Osman (102087429)
+Team member Hasaan Akhter (102400615)
+Team member Aakashdeep kanda (102014841)
+Team member Oshadha Ariyadasa (101925531)
 
 # Overview of the gameplay
 The battleship is a strategy game where the player places their fleet of ships on a 10x10 grid and taking turns firing at a location on their opponent's grid. The winner is the player who manages to sink their opponent's ship first. While it may seem mostly a game of chance, the strategy is in the placement of ships and choosing the most efficient location to fire.
@@ -99,3 +105,45 @@ The players sit down facing each other and secretly placing their ships in the b
 
 
 ## Assets
+Pictures and Screenshots
+
+Main menu
+https://github.com/alosh1998/QuickSnap/wiki/pic/start.png
+
+Game Mode 
+https://github.com/alosh1998/QuickSnap/wiki/pic/stage.png
+
+Ships 
+
+
+
+
+
+Board
+https://github.com/alosh1998/QuickSnap/wiki/pic/board.png
+
+End Screen 
+ 
+Sounds  
+Background Music
+https://www.freesoundeffects.com/free-track/basic-rock-fillintocra-1-a6-426750/
+
+Gameplay background music
+https://www.freesoundeffects.com/track/surf-gulls-shiphorn-623/
+
+Hit soundtrack
+https://www.freesoundeffects.com/free-track/explosion-3-466448/
+
+Win soundtrack 
+https://www.freesoundeffects.com/free-track/applause3-426808/
+
+Lose Soundtrack 
+https://www.freesoundeffects.com/track/video-game--game-over-3--85499/
+
+Miss the target soundtrack 
+https://www.freesoundeffects.com/track/missile-fly-by-69863/miss/
+
+Error Soundtrack 
+https://www.freesoundeffects.com/track/menu-sfx--wrong---invalid-selection---5-56053/
+
+
