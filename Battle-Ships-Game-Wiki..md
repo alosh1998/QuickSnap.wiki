@@ -8,8 +8,10 @@
 # Team and Title Details
 
 # Overview of the gameplay
+The battleship is a strategy game where the player places their fleet of ships on a 10x10 grid and taking turns firing at a location on their opponent's grid. The winner is the player who manages to sink their opponent's ship first. While it may seem mostly a game of chance, the strategy is in the placement of ships and choosing the most efficient location to fire.
+It's thought that battleships originated from a French game, L'Attaque was played originally played in world war one and while it does share some basic similarities with Battleships it's more complex. The first commercial version of the battleships game was marketed as Salvo and published in 1931 by the Starex company. Other renditions were released during the 1930s however they did not differ much from the original core game. Electronic versions of the board game hit the market in 2008 and soon after the game was made available to game consoles as downloadable content thanks to its simplicity.
 
-# Game screens and flow
+# Game screens and flow 
 ### _Overview of Game screens:_
 The game starts with a splash sound and shows the start screen which has a few options outlined such as the extend screen icon, the audio on/off icon and in the middle is the big Play/Start icon as shown below.
 
@@ -33,7 +35,7 @@ Once clicked on it the Stage selection appears which ask the player to select th
 
 [[pic/help.png]]
 
-Once the player selects the difficult level he is shown a strategy panel where he can arrange the position of his warships or use the random option on the right panel or delete the positions he have chosen and once he has arranged it the play Icon appears to prompt the user to start the game.
+Once the player selects the difficulty level he is shown a strategy panel where he can arrange the position of his warships or use the random option on the right panel or delete the positions he has chosen and once he has arranged it the play Icon appears to prompt the user to start the game.
 
 *_Strategy Panel_* 
 
@@ -55,7 +57,7 @@ Based on the coordinate selection the missile is launched from the battleship ai
 
 [[pic/move output.png]]
 
-A summarisation of the entire Game Flow can be seen in the below flow chart.
+A summarization of the entire Game Flow can be seen in the below flow chart.
 
 *_Game Flow_* 
 
@@ -69,21 +71,21 @@ A summarisation of the entire Game Flow can be seen in the below flow chart.
 *	1 Ship worth 6 squares
 *	1 Ship worth 10 squares
 ## 1st screen- 
-Game opens with a play button in the centre and options like full screen and sound are on top corners.
+The game opens with a play button in the center and options like full screen and sound are on top corners.
 ## 2nd screen 
-This is strategy screen a grid will appear on screen and player is asked to Strategize and arrange the ships in the grids provided. Reset button is available on side 
+This is strategy screen a grid will appear on the screen and the player is asked to Strategize and arrange the ships in the grids provided. A reset button is available on the side 
 ## 3rd screen 
-In this screen grid will appear and player is asked to choose one box. This triggers the 4th screen which includes visual graphics and shows a rocket coming out of one of ships and attacking enemy’s base. If enemy has put ship in the chosen box a blast will appear otherwise water splash will appear.
+In this screen, grid will appear and the player is asked to choose one box. This triggers the 4th screen which includes visual graphics and shows a rocket coming out of one of the ships and attacking the enemy’s base. If an enemy has put a ship in the chosen box a blast will appear otherwise water splash will appear.
 ## Last screen 
 After game end results appear on the screen and play again button comes up.
 
 # Gameplay
-Battleship is a board game where two players try to guess where the opponent’s ships are located in order to sink them before losing his/her fleet first. During world war 1 the game was mostly played using paper and pencil, later in 1967 it changed to be a plastic board game. The main purpose of the game is to guess where the opponent fleet are located in the board that is made up of vertical and horizontal grid. One player at a time calls out the location coordinates in the other’s player board in attempt to discover the exact location of the ship and sink them.
+Battleship is a board game where two players try to guess where the opponent’s ships are located in order to sink them before losing his/her fleet first. During world war 1 the game was mostly played using paper and pencil, later in 1967, it changed to be a plastic board game. The main purpose of the game is to guess where the opponent fleet is located in the board that is made up of vertical and horizontal grid. One player at a time calls out the location coordinates in the other’s player board in an attempt to discover the exact location of the ship and sink them.
 
 ### SETUP
 
-Each player has a board with two grids, bottom one for placing the ship and the upper one to mark shots. Each of the grid consist of columns marked by numbers from 1 to 10 and rows marked by alphabets from A-J. The setup contains also red and white pegs used to fill the holes on the board and the ships, the white peg is used to mark a miss and is placed in the grid while red one is used to mark shot in this case it will be used to fill the ship holes in case the ship was hit. It contains a set of a naval fleet as well of 5 ships each with different size and strength. Strength is defined by the number of holes in each ship, which determines how many hits it can take before it is sunk.
-The fleet include:
+Each player has a board with two grids, bottom one for placing the ship and the upper one to mark shots. Each of the grid consists of columns marked by numbers from 1 to 10 and rows marked by alphabets from A-J. The setup contains also red and white pegs used to fill the holes on the board and the ships, the white peg is used to mark a miss and is placed in the grid while red one is used to marking shot in this case it will be used to fill the ship holes in case the ship was hit. It contains a set of a naval fleet as well of 5 ships each with different size and strength. Strength is defined by the number of holes in each ship, which determines how many hits it can take before it is sunk.
+The fleet includes:
 -	Carrier  -  five holes
 -	Battleship  -  four holes
 -	Cruiser  -  three holes
@@ -93,7 +95,7 @@ The fleet include:
  
 ### BASIC GAMEPLAY
 
-The players sit down facing each other and secretly placing their ships in the bottom grid where the opponent can’t see, each player at a time calls a letter and a number that identifies row and column on the opponents grid and if the location of any of the ships corresponds, the opposite player places a red peg on the hole of the ship that was hit and announces “hit”, while the first player places a red peg also in his upper grid to mark a hit and never call this position again. If the player missed then both players put white peg on the location that was called on their upper grid  . once all the holes of the ship are filled the player loses the ship while the other player places a red peg on top of the board to mark the number of ships that was successfully shot down. The winner will have to sink all ships that are on the opponents’ board.
+The players sit down facing each other and secretly placing their ships in the bottom grid where the opponent can’t see, each player at a time calls a letter and a number that identifies row and column on the opponents grid and if the location of any of the ships corresponds, the opposite player places a red peg on the hole of the ship that was hit and announces “hit”, while the first player places a red peg also in his upper grid to mark a hit and never call this position again. If the player missed then both players put a white peg on the location that was called on their upper grid. once all the holes of the ship are filled the player loses the ship while the other player places a red peg on top of the board to mark the number of ships that were successfully shot down. The winner will have to sink all ships that are on the opponents’ board.
 
 
 ## Assets
